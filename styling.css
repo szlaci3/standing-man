@@ -1,0 +1,106 @@
+html body {
+  font-family: -apple-system,system-ui,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Fira Sans,Ubuntu,Oxygen,Oxygen Sans,Cantarell,Droid Sans,Apple Color Emoji,Segoe UI Emoji,Segoe UI Emoji,Segoe UI Symbol,Lucida Grande,Helvetica,Arial,sans-serif;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+}
+html {
+  background: #7a838b;
+}
+.t1 {
+    font-weight: normal;
+    font-size: 24px;
+    color: #000;
+    text-align: center;
+    margin-top: 29%;
+}
+.t2 {
+    font-weight: normal;
+    font-size: 20px;
+    color: #000;
+    text-align: center;
+    white-space: nowrap;
+}
+.t3 {
+    font-weight: normal;
+    font-size: 24px;
+    color: #74a0a4;
+    margin: 5vh 15px 0;
+    text-decoration: none;
+}
+.t4 {
+    font-weight: normal;
+    font-size: 14px;
+    color: #a2c0c3;
+    margin: 15px 15px 0;
+    text-decoration: none;
+}
+.shadow {
+  box-shadow: -10px 10px 7px #1a2a44;
+}
+
+.all {
+  display: grid;
+  grid-template-columns: 4fr 1fr;
+  height: calc(100vh - 50px);
+  margin: 25px auto;
+  width: 1330px;
+  max-width: calc(100vw - 50px);
+}
+.middle {
+  border-radius: 7px 0px 7px 7px;
+  background: #224761 url(./standing.jpg) 0 0 / 1330px no-repeat;
+  padding-left: 25%;
+  z-index: 2;
+  position: relative;
+}
+.side {
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+  row-gap: 15px;
+}
+.extra {
+  border-radius: 0px 7px 7px 0px;
+  background: #224761 url(./standing.jpg) calc(max(40px - 80vw, 100%)) 0 / 1330px no-repeat;
+  position: relative;
+}
+.link:hover {
+  opacity: .8;
+}
+.link {
+  border-radius: 7px;
+  margin-left: 15px;
+  display: block;
+  text-decoration: none;
+  transition: opacity .2s;
+}
+.link1 {
+  background: #13364e;
+}
+.link2 {
+  background: #213638;
+}
+.link3 {
+  background: #122549;
+}
+.portfolio {
+  font-size: 24px;
+  color: #93f6ff;
+  color: #ccf6ff88;
+  border: 6px solid #ccf6ff88;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+@media screen and (max-width: 990px) {
+.portfolio {
+  color: #000;
+  font-size: 12px;
+}
+}
